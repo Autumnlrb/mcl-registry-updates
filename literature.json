@@ -358,7 +358,7 @@
       ]
     }
   ],
-  "generated_at": "2026-11-28T13:02:02.985999+00:00",
+  "generated_at": "2026-11-28T23:20:04.415567+00:00",
   "items": [
     {
       "data_cutoff": null,
@@ -490,6 +490,20 @@
       "data_cutoff": null,
       "discovered_at": "2026-11-25T00:06:27.423142+00:00",
       "doi": null,
+      "id": "eha:4160320",
+      "kind": "meeting_abstract",
+      "last_seen_at": "2026-11-25T00:06:27.423142+00:00",
+      "published_at": "2025-06",
+      "review_status": "awaiting_review",
+      "source": "eha",
+      "title": "REAL-WORLD ZANUBRUTINIB TREATMENT PATTERNS IN MANTLE CELL LYMPHOMA AMONG US COMMUNITY ONCOLOGY PATIENTS WITH PRIOR BRUTON TYROSINE KINASE INHIBITOR THERAPY",
+      "trial_ids": [],
+      "url": "https://library.ehaweb.org/eha/2025/eha2025-congress/4160320/rushir.choksi.real-world.zanubrutinib.treatment.patterns.in.mantle.cell.html"
+    },
+    {
+      "data_cutoff": null,
+      "discovered_at": "2026-11-25T00:06:27.423142+00:00",
+      "doi": null,
       "id": "eha:4160284",
       "kind": "meeting_abstract",
       "last_seen_at": "2026-11-25T00:06:27.423142+00:00",
@@ -527,20 +541,6 @@
       "title": "DEFERASIROX AS A NOVEL THERAPY TO OVERCOME MCL1-DRIVEN THERAPY ESCAPE IN MANTLE CELL LYMPHOMA",
       "trial_ids": [],
       "url": "https://library.ehaweb.org/eha/2025/eha2025-congress/4159429/saar.shapira.deferasirox.as.a.novel.therapy.to.overcome.mcl1-driven.therapy.html"
-    },
-    {
-      "data_cutoff": null,
-      "discovered_at": "2026-11-25T00:06:27.423142+00:00",
-      "doi": null,
-      "id": "eha:4160320",
-      "kind": "meeting_abstract",
-      "last_seen_at": "2026-11-25T00:06:27.423142+00:00",
-      "published_at": null,
-      "review_status": "awaiting_review",
-      "source": "eha",
-      "title": "REAL-WORLD ZANUBRUTINIB TREATMENT PATTERNS IN MANTLE CELL LYMPHOMA AMONG US COMMUNITY ONCOLOGY PATIENTS WITH PRIOR BRUTON TYROSINE KINASE INHIBITOR THERAPY",
-      "trial_ids": [],
-      "url": "https://library.ehaweb.org/eha/2025/eha2025-congress/4160320/rushir.choksi.real-world.zanubrutinib.treatment.patterns.in.mantle.cell.html"
     },
     {
       "data_cutoff": null,
@@ -1239,6 +1239,38 @@
       "data_cutoff": null,
       "discovered_at": "2026-11-21T08:24:08.282037+00:00",
       "doi": null,
+      "id": "eha:4160948",
+      "kind": "meeting_abstract",
+      "last_seen_at": "2026-11-21T08:24:08.282037+00:00",
+      "published_at": "2025-06",
+      "review_status": "awaiting_review",
+      "source": "eha",
+      "title": "GOLDILOX: FIRST EXPERIENCE OF SAFETY AND ACTIVITY OF TWO DOSING STRATEGIES OF PIRTOBRUTINIB AND GLOFITAMAB FOR MANTLE CELL LYMPHOMA IN PATIENTS PREVIOUSLY TREATED WITH COVALENT BTK INHIBITORS - AN ALLG STUDY",
+      "trial_ids": [
+        "NCT05833763"
+      ],
+      "url": "https://library.ehaweb.org/eha/2025/eha2025-congress/4160948/chan.y.cheah.goldilox.first.experience.of.safety.and.activity.of.two.dosing.html"
+    },
+    {
+      "data_cutoff": null,
+      "discovered_at": "2026-11-21T08:24:08.282037+00:00",
+      "doi": null,
+      "id": "eha:4160945",
+      "kind": "meeting_abstract",
+      "last_seen_at": "2026-11-21T08:24:08.282037+00:00",
+      "published_at": "2025-06",
+      "review_status": "awaiting_review",
+      "source": "eha",
+      "title": "ZR STUDY: A PROSPECTIVE PHASE II CLINICAL TRIAL EVALUATING ZANUBRUTINIB-RITUXIMAB INDUCTION THERAPY WITH OR WITHOUT AUTOLOGOUS STEM CELL TRANSPLANTATION IN TREATMENT-NAÏVE MANTLE CELL LYMPHOMA",
+      "trial_ids": [
+        "NCT05504603"
+      ],
+      "url": "https://library.ehaweb.org/eha/2025/eha2025-congress/4160945/chang-ju.qu.zr.study.a.prospective.phase.ii.clinical.trial.evaluating.html"
+    },
+    {
+      "data_cutoff": null,
+      "discovered_at": "2026-11-21T08:24:08.282037+00:00",
+      "doi": null,
       "id": "eha:4161043",
       "kind": "meeting_abstract",
       "last_seen_at": "2026-11-21T08:24:08.282037+00:00",
@@ -1318,34 +1350,6 @@
       "title": "LONG-TERM SURVIVAL TRENDS IN ADVANCED-STAGE MANTLE CELL LYMPHOMA: A POOLED ANALYSIS OF SIX RANDOMIZED PHASE III TRIALS FROM 1996 TO 2020",
       "trial_ids": [],
       "url": "https://library.ehaweb.org/eha/2025/eha2025-congress/4160950/linmiao.jiang.long-term.survival.trends.in.advanced-stage.mantle.cell.lymphoma.html"
-    },
-    {
-      "data_cutoff": null,
-      "discovered_at": "2026-11-21T08:24:08.282037+00:00",
-      "doi": null,
-      "id": "eha:4160948",
-      "kind": "meeting_abstract",
-      "last_seen_at": "2026-11-21T08:24:08.282037+00:00",
-      "published_at": null,
-      "review_status": "awaiting_review",
-      "source": "eha",
-      "title": "GOLDILOX: FIRST EXPERIENCE OF SAFETY AND ACTIVITY OF TWO DOSING STRATEGIES OF PIRTOBRUTINIB AND GLOFITAMAB FOR MANTLE CELL LYMPHOMA IN PATIENTS PREVIOUSLY TREATED WITH COVALENT BTK INHIBITORS - AN ALLG STUDY",
-      "trial_ids": [],
-      "url": "https://library.ehaweb.org/eha/2025/eha2025-congress/4160948/chan.y.cheah.goldilox.first.experience.of.safety.and.activity.of.two.dosing.html"
-    },
-    {
-      "data_cutoff": null,
-      "discovered_at": "2026-11-21T08:24:08.282037+00:00",
-      "doi": null,
-      "id": "eha:4160945",
-      "kind": "meeting_abstract",
-      "last_seen_at": "2026-11-21T08:24:08.282037+00:00",
-      "published_at": null,
-      "review_status": "awaiting_review",
-      "source": "eha",
-      "title": "ZR STUDY: A PROSPECTIVE PHASE II CLINICAL TRIAL EVALUATING ZANUBRUTINIB-RITUXIMAB INDUCTION THERAPY WITH OR WITHOUT AUTOLOGOUS STEM CELL TRANSPLANTATION IN TREATMENT-NAÏVE MANTLE CELL LYMPHOMA",
-      "trial_ids": [],
-      "url": "https://library.ehaweb.org/eha/2025/eha2025-congress/4160945/chang-ju.qu.zr.study.a.prospective.phase.ii.clinical.trial.evaluating.html"
     },
     {
       "data_cutoff": null,
@@ -2069,10 +2073,10 @@
     },
     "eha": {
       "count": 79,
-      "last_attempt_at": "2026-11-28T13:02:02.985999+00:00",
-      "last_success_at": "2026-11-25T00:06:27.423142+00:00",
-      "scope": "EHA Library 公开摘要索引，起查第 61 页",
-      "status": "stale",
+      "last_attempt_at": "2026-11-28T23:20:04.415567+00:00",
+      "last_success_at": "2026-11-28T23:20:04.415567+00:00",
+      "scope": "EHA Library 公开摘要索引，起查第 67 页",
+      "status": "ok",
       "url": "https://library.ehaweb.org/eha/content_mapping"
     },
     "pubmed": {
