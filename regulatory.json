@@ -9,7 +9,7 @@
       "url": "https://www.federalregister.gov/documents/2026/09/22/2026-19350/nonclinical-testing-terminology"
     }
   ],
-  "checked_at": "2026-11-28T23:20:04+00:00",
+  "checked_at": "2026-11-29T23:41:05+00:00",
   "direct_hits": 0,
   "events": [
     {
@@ -314,9 +314,9 @@
       "title": "ODAC 正式表决｜STARGLO",
       "url": "https://www.fda.gov/media/187747/download#page=10",
       "vote": {
-        "yes": 1,
+        "abstain": 0,
         "no": 8,
-        "abstain": 0
+        "yes": 1
       }
     },
     {
@@ -688,115 +688,192 @@
   ],
   "sources": [
     {
-      "checked_at": "2026-11-28T23:20:04+00:00",
+      "checked_at": "2026-11-29T23:41:05+00:00",
       "item_count": 0,
       "name": "FDA 咨询委员会日历",
-      "status": "ok",
+      "status": "error",
       "url": "https://www.fda.gov/advisory-committees/advisory-committee-calendar"
     },
     {
-      "checked_at": "2026-11-28T23:20:04+00:00",
-      "item_count": 2,
+      "checked_at": "2026-11-29T23:41:05+00:00",
+      "item_count": 0,
       "name": "FDA ODAC 2025 年归档",
-      "status": "ok",
+      "status": "error",
       "url": "https://www.fda.gov/advisory-committees/oncologic-drugs-advisory-committee/2025-meeting-materials-oncologic-drugs-advisory-committee"
     },
     {
-      "checked_at": "2026-11-28T23:20:04+00:00",
-      "item_count": 1,
+      "checked_at": "2026-11-29T23:41:05+00:00",
+      "item_count": 0,
       "name": "FDA ODAC 2026 年归档",
-      "status": "ok",
+      "status": "error",
       "url": "https://www.fda.gov/advisory-committees/oncologic-drugs-advisory-committee/2026-meeting-materials-oncologic-drugs-advisory-committee"
     },
     {
-      "checked_at": "2026-11-28T23:20:04+00:00",
-      "item_count": 8,
+      "checked_at": "2026-11-29T23:41:05+00:00",
+      "item_count": 0,
       "name": "FDA 肿瘤及血液恶性肿瘤批准公告",
-      "status": "ok",
+      "status": "error",
       "url": "https://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications"
     },
     {
-      "checked_at": "2026-11-28T23:20:04+00:00",
-      "item_count": 6,
+      "checked_at": "2026-11-29T23:41:05+00:00",
+      "item_count": 0,
       "name": "FDA 加速批准／仍待验证",
-      "status": "ok",
+      "status": "error",
       "url": "https://www.fda.gov/drugs/cancer-approvals/ongoing-cancer-accelerated-approvals"
     },
     {
-      "checked_at": "2026-11-28T23:20:04+00:00",
-      "item_count": 3,
+      "checked_at": "2026-11-29T23:41:05+00:00",
+      "item_count": 0,
       "name": "FDA 加速批准／临床获益已验证",
-      "status": "ok",
+      "status": "error",
       "url": "https://www.fda.gov/drugs/cancer-approvals/verified-clinical-benefit-cancer-accelerated-approvals"
     },
     {
-      "checked_at": "2026-11-28T23:20:04+00:00",
-      "item_count": 1,
+      "checked_at": "2026-11-29T23:41:05+00:00",
+      "item_count": 0,
       "name": "FDA 加速批准／已撤回",
-      "status": "ok",
+      "status": "error",
       "url": "https://www.fda.gov/drugs/cancer-approvals/withdrawn-cancer-accelerated-approvals"
     },
     {
-      "checked_at": "2026-11-28T23:20:04+00:00",
+      "checked_at": "2026-11-29T23:41:05+00:00",
       "item_count": 0,
-      "name": "July 17, 2025: Meeting of the Oncologic Drugs Advisory Committee",
-      "status": "ok",
-      "url": "https://www.fda.gov/advisory-committees/july-17-2025-meeting-oncologic-drugs-advisory-committee-07172025"
-    },
-    {
-      "checked_at": "2026-11-28T23:20:04+00:00",
-      "item_count": 6,
-      "name": "May 20-21, 2025: Meeting of the Oncologic Drugs Advisory Committee",
-      "status": "ok",
+      "name": "FDA STARGLO 历史会议",
+      "status": "error",
       "url": "https://www.fda.gov/advisory-committees/advisory-committee-calendar/may-20-21-2025-meeting-oncologic-drugs-advisory-committee-05202025"
     },
     {
-      "checked_at": "2026-11-28T23:20:04+00:00",
+      "checked_at": "2026-11-29T23:41:05+00:00",
       "item_count": 0,
-      "name": "April 30, 2026: Meeting of the Oncologic Drugs Advisory Committee Meeting Announcement",
-      "status": "ok",
-      "url": "https://www.fda.gov/advisory-committees/advisory-committee-calendar/april-30-2026-meeting-oncologic-drugs-advisory-committee-meeting-announcement-04302026"
-    },
-    {
-      "checked_at": "2026-11-28T23:20:04+00:00",
-      "item_count": 5,
       "name": "美国联邦公报｜FDA 规则与指南 1",
-      "scope": "最近 120 天 · 主题 oncology · 已读 1 页 · 每页 20 条、最多 3 页 · 相关候选 5 条",
-      "status": "ok",
-      "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=food-and-drug-administration&conditions%5Bpublication_date%5D%5Bgte%5D=2026-08-01&conditions%5Bpublication_date%5D%5Blte%5D=2026-11-29&conditions%5Bterm%5D=oncology&order=newest&per_page=20&page=1&conditions%5Btype%5D%5B%5D=NOTICE&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=RULE&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=action&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=pdf_url"
+      "scope": "最近 120 天 · 主题 oncology · 已读 0 页 · 每页 20 条、最多 3 页 · 相关候选 0 条 · 未核完整窗口，保留先前发现",
+      "status": "error",
+      "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=food-and-drug-administration&conditions%5Bpublication_date%5D%5Bgte%5D=2026-08-02&conditions%5Bpublication_date%5D%5Blte%5D=2026-11-30&conditions%5Bterm%5D=oncology&order=newest&per_page=20&page=1&conditions%5Btype%5D%5B%5D=NOTICE&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=RULE&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=action&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=pdf_url"
     },
     {
-      "checked_at": "2026-11-28T23:20:04+00:00",
-      "item_count": 1,
+      "checked_at": "2026-11-29T23:41:05+00:00",
+      "item_count": 0,
       "name": "美国联邦公报｜FDA 规则与指南 2",
-      "scope": "最近 120 天 · 主题 \"accelerated approval\" · 已读 1 页 · 每页 20 条、最多 3 页 · 相关候选 1 条",
-      "status": "ok",
-      "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=food-and-drug-administration&conditions%5Bpublication_date%5D%5Bgte%5D=2026-08-01&conditions%5Bpublication_date%5D%5Blte%5D=2026-11-29&conditions%5Bterm%5D=%22accelerated+approval%22&order=newest&per_page=20&page=1&conditions%5Btype%5D%5B%5D=NOTICE&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=RULE&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=action&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=pdf_url"
+      "scope": "最近 120 天 · 主题 \"accelerated approval\" · 已读 0 页 · 每页 20 条、最多 3 页 · 相关候选 0 条 · 未核完整窗口，保留先前发现",
+      "status": "error",
+      "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=food-and-drug-administration&conditions%5Bpublication_date%5D%5Bgte%5D=2026-08-02&conditions%5Bpublication_date%5D%5Blte%5D=2026-11-30&conditions%5Bterm%5D=%22accelerated+approval%22&order=newest&per_page=20&page=1&conditions%5Btype%5D%5B%5D=NOTICE&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=RULE&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=action&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=pdf_url"
     },
     {
-      "checked_at": "2026-11-28T23:20:04+00:00",
-      "item_count": 3,
+      "checked_at": "2026-11-29T23:41:05+00:00",
+      "item_count": 0,
       "name": "美国联邦公报｜FDA 规则与指南 3",
-      "scope": "最近 120 天 · 主题 \"clinical trial\" endpoints · 已读 1 页 · 每页 20 条、最多 3 页 · 相关候选 3 条",
-      "status": "ok",
-      "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=food-and-drug-administration&conditions%5Bpublication_date%5D%5Bgte%5D=2026-08-01&conditions%5Bpublication_date%5D%5Blte%5D=2026-11-29&conditions%5Bterm%5D=%22clinical+trial%22+endpoints&order=newest&per_page=20&page=1&conditions%5Btype%5D%5B%5D=NOTICE&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=RULE&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=action&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=pdf_url"
+      "scope": "最近 120 天 · 主题 \"clinical trial\" endpoints · 已读 0 页 · 每页 20 条、最多 3 页 · 相关候选 0 条 · 未核完整窗口，保留先前发现",
+      "status": "error",
+      "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=food-and-drug-administration&conditions%5Bpublication_date%5D%5Bgte%5D=2026-08-02&conditions%5Bpublication_date%5D%5Blte%5D=2026-11-30&conditions%5Bterm%5D=%22clinical+trial%22+endpoints&order=newest&per_page=20&page=1&conditions%5Btype%5D%5B%5D=NOTICE&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=RULE&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=action&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=pdf_url"
     },
     {
-      "checked_at": "2026-11-28T23:20:04+00:00",
+      "checked_at": "2026-11-29T23:41:05+00:00",
       "item_count": 0,
       "name": "openFDA 完整回复函公开索引｜BLA 761309",
-      "status": "ok",
+      "status": "error",
       "url": "https://api.fda.gov/transparency/crl.json?search=application_number:%22761309%22&limit=100"
     },
     {
-      "checked_at": "2026-11-28T23:20:04+00:00",
-      "item_count": 13,
-      "name": "已核对的 FDA 历史公文",
-      "status": "ok",
+      "checked_at": "2026-11-29T23:41:05+00:00",
+      "item_count": 0,
+      "name": "公文取回失败｜FDA 会议公告｜Glofitamab + GemOx",
+      "status": "error",
       "url": "https://www.fda.gov/advisory-committees/advisory-committee-calendar/may-20-21-2025-meeting-oncologic-drugs-advisory-committee-05202025"
     },
     {
-      "checked_at": "2026-11-28T23:20:04+00:00",
+      "checked_at": "2026-11-29T23:41:05+00:00",
+      "item_count": 0,
+      "name": "公文取回失败｜历史 ODAC 议程｜Glofitamab + GemOx",
+      "status": "error",
+      "url": "https://www.fda.gov/media/186520/download"
+    },
+    {
+      "checked_at": "2026-11-29T23:41:05+00:00",
+      "item_count": 0,
+      "name": "公文取回失败｜FDA 与 Genentech 合并简报｜STARGLO",
+      "status": "error",
+      "url": "https://www.fda.gov/media/186525/download"
+    },
+    {
+      "checked_at": "2026-11-29T23:41:05+00:00",
+      "item_count": 0,
+      "name": "公文取回失败｜FDA 审评立场｜STARGLO",
+      "status": "error",
+      "url": "https://www.fda.gov/media/186525/download"
+    },
+    {
+      "checked_at": "2026-11-29T23:41:05+00:00",
+      "item_count": 0,
+      "name": "公文取回失败｜Genentech 申办方立场｜STARGLO",
+      "status": "error",
+      "url": "https://www.fda.gov/media/186558/download"
+    },
+    {
+      "checked_at": "2026-11-29T23:41:05+00:00",
+      "item_count": 0,
+      "name": "公文取回失败｜ODAC 正式表决｜STARGLO",
+      "status": "error",
+      "url": "https://www.fda.gov/media/187747/download"
+    },
+    {
+      "checked_at": "2026-11-29T23:41:05+00:00",
+      "item_count": 0,
+      "name": "公文取回失败｜FDA 加速批准｜Glofitamab 单药",
+      "status": "error",
+      "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/fda-grants-accelerated-approval-glofitamab-gxbm-selected-relapsed-or-refractory-large-b-cell"
+    },
+    {
+      "checked_at": "2026-11-29T23:41:05+00:00",
+      "item_count": 0,
+      "name": "公文取回失败｜FDA 临床审评｜Liso-cel 用于 MCL",
+      "status": "error",
+      "url": "https://www.fda.gov/media/179344/download"
+    },
+    {
+      "checked_at": "2026-11-29T23:41:05+00:00",
+      "item_count": 0,
+      "name": "公文取回失败｜FDA 批准函｜Liso-cel 用于 MCL",
+      "status": "error",
+      "url": "https://www.fda.gov/media/178992/download"
+    },
+    {
+      "checked_at": "2026-11-29T23:41:05+00:00",
+      "item_count": 0,
+      "name": "公文取回失败｜FDA 多学科审评｜Sonrotoclax",
+      "status": "error",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220711Orig1s000MultidisciplineR.pdf"
+    },
+    {
+      "checked_at": "2026-11-29T23:41:05+00:00",
+      "item_count": 0,
+      "name": "公文取回失败｜FDA 加速批准函｜Sonrotoclax",
+      "status": "error",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220711Orig1s000Approv.pdf"
+    },
+    {
+      "checked_at": "2026-11-29T23:41:05+00:00",
+      "item_count": 0,
+      "name": "公文取回失败｜FDA 批准所据研究｜Sonrotoclax",
+      "status": "error",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-sonrotoclax-relapsed-or-refractory-mantle-cell-lymphoma"
+    },
+    {
+      "checked_at": "2026-11-29T23:41:05+00:00",
+      "item_count": 0,
+      "name": "公文取回失败｜FDA 撤回适应证｜Ibrutinib",
+      "status": "error",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2023-12-18/pdf/2023-27662.pdf"
+    },
+    {
+      "checked_at": "2026-11-29T23:41:05+00:00",
+      "item_count": 0,
+      "name": "已核对的 FDA 历史公文",
+      "status": "partial",
+      "url": "https://www.fda.gov/advisory-committees/advisory-committee-calendar/may-20-21-2025-meeting-oncologic-drugs-advisory-committee-05202025"
+    },
+    {
+      "checked_at": "2026-11-29T23:41:05+00:00",
       "item_count": 0,
       "name": "Genentech 历史公告链接",
       "status": "error",
