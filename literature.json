@@ -358,15 +358,43 @@
       ]
     }
   ],
-  "generated_at": "2026-12-02T23:20:06.723082+00:00",
+  "generated_at": "2026-12-03T23:20:06.701580+00:00",
   "items": [
+    {
+      "data_cutoff": null,
+      "discovered_at": "2026-12-03T23:20:06.701580+00:00",
+      "doi": "10.2147/DDDT.S660894",
+      "id": "pmid:43128902",
+      "kind": "paper",
+      "last_seen_at": "2026-12-03T23:20:06.701580+00:00",
+      "published_at": "2026-11-26",
+      "review_status": "awaiting_review",
+      "source": "pubmed",
+      "title": "Post-CAR-T Maintenance Therapy in High-Risk B-Cell Lymphomas: A Risk-Stratified and Mechanism-Matched Decision Framework.",
+      "trial_ids": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43128902/"
+    },
+    {
+      "data_cutoff": null,
+      "discovered_at": "2026-12-03T23:20:06.701580+00:00",
+      "doi": "10.11406/rinketsu.67.1601",
+      "id": "pmid:43127276",
+      "kind": "paper",
+      "last_seen_at": "2026-12-03T23:20:06.701580+00:00",
+      "published_at": "2026",
+      "review_status": "awaiting_review",
+      "source": "pubmed",
+      "title": "[Mantle cell lymphoma with transformation to the pleomorphic variant at relapse].",
+      "trial_ids": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127276/"
+    },
     {
       "data_cutoff": null,
       "discovered_at": "2026-12-01T23:20:06.879896+00:00",
       "doi": "10.1038/s41375-026-03212-w",
       "id": "pmid:43113785",
       "kind": "paper",
-      "last_seen_at": "2026-12-01T23:20:06.879896+00:00",
+      "last_seen_at": "2026-12-03T23:20:06.701580+00:00",
       "published_at": "2026-11-30",
       "review_status": "awaiting_review",
       "source": "pubmed",
@@ -380,7 +408,7 @@
       "doi": "10.7759/cureus.118867",
       "id": "pmid:43115393",
       "kind": "paper",
-      "last_seen_at": "2026-12-01T23:20:06.879896+00:00",
+      "last_seen_at": "2026-12-03T23:20:06.701580+00:00",
       "published_at": "2026-10-30",
       "review_status": "awaiting_review",
       "source": "pubmed",
@@ -427,7 +455,10 @@
       "review_status": "awaiting_review",
       "source": "eha",
       "title": "BGB-11417-302, A PHASE?3, RANDOMIZED, DOUBLE-BLIND STUDY OF SONROTOCLAX (BGB-11417) + ZANUBRUTINIB VS PLACEBO + ZANUBRUTINIB IN PATIENTS WITH RELAPSED OR REFRACTORY MANTLE CELL LYMPHOMA",
-      "trial_ids": [],
+      "trial_ids": [
+        "NCT04277637",
+        "NCT06742996"
+      ],
       "url": "https://library.ehaweb.org/eha/2025/eha2025-congress/4162328/marie.hughes.bgb-11417-302.a.phase.3.randomized.double-blind.study.of.html"
     },
     {
@@ -1819,34 +1850,6 @@
     },
     {
       "data_cutoff": null,
-      "discovered_at": "2026-11-18T03:45:43.768295+00:00",
-      "doi": "10.1002/jha2.70430",
-      "id": "pmid:42910155",
-      "kind": "paper",
-      "last_seen_at": "2026-11-18T03:45:43.768295+00:00",
-      "published_at": "2026-10-21",
-      "review_status": "awaiting_review",
-      "source": "pubmed",
-      "title": "Pulmonary Involvement in Chronic Lymphocytic Leukemia: A Structured Diagnostic Approach to Diffuse Infiltrates-A Case Report.",
-      "trial_ids": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42910155/"
-    },
-    {
-      "data_cutoff": null,
-      "discovered_at": "2026-11-18T03:45:43.768295+00:00",
-      "doi": "10.1182/bloodadvances.2026022200",
-      "id": "pmid:42906182",
-      "kind": "paper",
-      "last_seen_at": "2026-11-18T03:45:43.768295+00:00",
-      "published_at": "2026-10-21",
-      "review_status": "awaiting_review",
-      "source": "pubmed",
-      "title": "Glofitamab with polatuzumab vedotin in relapsed/refractory central nervous system lymphomas.",
-      "trial_ids": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42906182/"
-    },
-    {
-      "data_cutoff": null,
       "discovered_at": "2026-11-18T03:44:40.541955+00:00",
       "doi": "10.1200/jco.2026.44.19_suppl.261",
       "id": "doi:10.1200/jco.2026.44.19_suppl.261",
@@ -2067,24 +2070,24 @@
     },
     "ash": {
       "count": 111,
-      "last_attempt_at": "2026-12-01T23:20:06.879896+00:00",
-      "last_success_at": "2026-12-01T23:20:06.879896+00:00",
+      "last_attempt_at": "2026-12-03T23:20:06.701580+00:00",
+      "last_success_at": "2026-12-03T23:20:06.701580+00:00",
       "scope": "ASH 2026 淋巴系统肿瘤官方目录及媒体精选；相关场次累计覆盖 13/14；本次轮查 3 场；目录尚未轮查完",
       "status": "ok",
       "url": "https://onlineprogram.hematology.org/results-topic.aspx?topic=Lymphoid+Malignancies"
     },
     "eha": {
       "count": 90,
-      "last_attempt_at": "2026-12-01T23:20:06.879896+00:00",
-      "last_success_at": "2026-12-01T23:20:06.879896+00:00",
-      "scope": "EHA Library 公开摘要索引，起查第 79 页",
+      "last_attempt_at": "2026-12-03T23:20:06.701580+00:00",
+      "last_success_at": "2026-12-03T23:20:06.701580+00:00",
+      "scope": "EHA Library 公开摘要索引，起查第 1 页",
       "status": "ok",
       "url": "https://library.ehaweb.org/eha/content_mapping"
     },
     "pubmed": {
-      "count": 90,
-      "last_attempt_at": "2026-12-01T23:20:06.879896+00:00",
-      "last_success_at": "2026-12-01T23:20:06.879896+00:00",
+      "count": 92,
+      "last_attempt_at": "2026-12-03T23:20:06.701580+00:00",
+      "last_success_at": "2026-12-03T23:20:06.701580+00:00",
       "scope": "PubMed 新入库论文，按入库日期回看 3 天",
       "status": "ok",
       "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
