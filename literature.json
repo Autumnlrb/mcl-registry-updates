@@ -358,7 +358,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-08T23:34:31.020897+00:00",
+  "generated_at": "2026-12-09T05:36:28.554034+00:00",
   "items": [
     {
       "data_cutoff": null,
@@ -1707,7 +1707,9 @@
       "review_status": "awaiting_review",
       "source": "eha",
       "title": "GERMLINE NFKB1 VARIANT IS INDICATIVE OF INFERIOR OVERALL AND POST-RELAPSE SURVIVAL OUTCOMES IN PATIENTS WITH MANTLE CELL LYMPHOMA: ANALYSIS OF 459 CZECH PATIENTS REGISTRY COHORT",
-      "trial_ids": [],
+      "trial_ids": [
+        "NCT03199066"
+      ],
       "url": "https://library.ehaweb.org/eha/2026/eha-2026/4210473/jana.karolov.germline.nfkb1.variant.is.indicative.of.inferior.overall.and.html"
     },
     {
@@ -2074,18 +2076,18 @@
     },
     "ash": {
       "count": 111,
-      "last_attempt_at": "2026-12-08T23:34:31.020897+00:00",
-      "last_success_at": "2026-12-07T23:20:07.107697+00:00",
+      "last_attempt_at": "2026-12-09T05:36:28.554034+00:00",
+      "last_success_at": "2026-12-09T05:36:28.554034+00:00",
       "scope": "ASH 2026 淋巴系统肿瘤官方目录及媒体精选；相关场次累计覆盖 13/14；本次轮查 3 场；目录尚未轮查完",
-      "status": "stale",
+      "status": "ok",
       "url": "https://onlineprogram.hematology.org/results-topic.aspx?topic=Lymphoid+Malignancies"
     },
     "eha": {
       "count": 90,
-      "last_attempt_at": "2026-12-08T23:34:31.020897+00:00",
-      "last_success_at": "2026-12-07T23:20:07.107697+00:00",
-      "scope": "EHA Library 公开摘要索引，起查第 19 页",
-      "status": "stale",
+      "last_attempt_at": "2026-12-09T05:36:28.554034+00:00",
+      "last_success_at": "2026-12-09T05:36:28.554034+00:00",
+      "scope": "EHA Library 公开摘要索引，起查第 25 页",
+      "status": "ok",
       "url": "https://library.ehaweb.org/eha/content_mapping"
     },
     "pubmed": {
