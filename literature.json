@@ -358,15 +358,45 @@
       ]
     }
   ],
-  "generated_at": "2026-12-09T23:20:05.112263+00:00",
+  "generated_at": "2026-12-10T23:37:16.870749+00:00",
   "items": [
+    {
+      "data_cutoff": null,
+      "discovered_at": "2026-12-10T23:37:16.870749+00:00",
+      "doi": "10.1002/1545-5017.70883",
+      "id": "pmid:43162068",
+      "kind": "paper",
+      "last_seen_at": "2026-12-10T23:37:16.870749+00:00",
+      "published_at": "2026-12-09",
+      "review_status": "awaiting_review",
+      "source": "pubmed",
+      "title": "Mantle Cell Lymphoma in an Adolescent With Nijmegen Breakage Syndrome: Expanding the Lymphoproliferative Spectrum of DNA Repair Disorders.",
+      "trial_ids": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162068/"
+    },
+    {
+      "data_cutoff": null,
+      "discovered_at": "2026-12-10T23:37:16.870749+00:00",
+      "doi": "10.1111/bjh.70970",
+      "id": "pmid:43158279",
+      "kind": "paper",
+      "last_seen_at": "2026-12-10T23:37:16.870749+00:00",
+      "published_at": "2026-12-09",
+      "review_status": "awaiting_review",
+      "source": "pubmed",
+      "title": "Comparative outcomes of lisocabtagene maraleucel versus an external control arm of real-world patients with third-line or later relapsed or refractory mantle cell lymphoma.",
+      "trial_ids": [
+        "NCT02631044"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158279/"
+    },
     {
       "data_cutoff": null,
       "discovered_at": "2026-12-08T23:34:31.020897+00:00",
       "doi": "10.1182/blood.2026036114",
       "id": "pmid:43147983",
       "kind": "paper",
-      "last_seen_at": "2026-12-08T23:34:31.020897+00:00",
+      "last_seen_at": "2026-12-10T23:37:16.870749+00:00",
       "published_at": "2026-12-04",
       "review_status": "awaiting_review",
       "source": "pubmed",
@@ -382,7 +412,7 @@
       "doi": "10.4103/ijpm.ijpm_981_25",
       "id": "pmid:43146691",
       "kind": "paper",
-      "last_seen_at": "2026-12-08T23:34:31.020897+00:00",
+      "last_seen_at": "2026-12-10T23:37:16.870749+00:00",
       "published_at": "2026-12-04",
       "review_status": "awaiting_review",
       "source": "pubmed",
@@ -396,7 +426,7 @@
       "doi": "10.7759/cureus.119184",
       "id": "pmid:43144243",
       "kind": "paper",
-      "last_seen_at": "2026-12-08T23:34:31.020897+00:00",
+      "last_seen_at": "2026-12-10T23:37:16.870749+00:00",
       "published_at": "2026-11-05",
       "review_status": "awaiting_review",
       "source": "pubmed",
@@ -1828,34 +1858,6 @@
     },
     {
       "data_cutoff": null,
-      "discovered_at": "2026-11-18T03:45:43.768295+00:00",
-      "doi": "10.1038/s41408-026-01658-w",
-      "id": "pmid:42963359",
-      "kind": "paper",
-      "last_seen_at": "2026-11-18T03:45:43.768295+00:00",
-      "published_at": "2026-10-30",
-      "review_status": "awaiting_review",
-      "source": "pubmed",
-      "title": "Socioeconomic deprivation does not affect survival outcomes in patients with mantle cell lymphoma: evidence from a German nationwide study.",
-      "trial_ids": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42963359/"
-    },
-    {
-      "data_cutoff": null,
-      "discovered_at": "2026-11-18T03:45:43.768295+00:00",
-      "doi": "10.1080/10428194.2026.2750499",
-      "id": "pmid:42958845",
-      "kind": "paper",
-      "last_seen_at": "2026-11-18T03:45:43.768295+00:00",
-      "published_at": "2026-10-29",
-      "review_status": "awaiting_review",
-      "source": "pubmed",
-      "title": "Lower baseline eosinophil counts are associated with inferior survival in Mantle cell lymphoma.",
-      "trial_ids": [],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42958845/"
-    },
-    {
-      "data_cutoff": null,
       "discovered_at": "2026-11-18T03:44:40.541955+00:00",
       "doi": "10.1200/jco.2026.44.19_suppl.261",
       "id": "doi:10.1200/jco.2026.44.19_suppl.261",
@@ -2076,24 +2078,24 @@
     },
     "ash": {
       "count": 111,
-      "last_attempt_at": "2026-12-09T05:36:28.554034+00:00",
-      "last_success_at": "2026-12-09T05:36:28.554034+00:00",
+      "last_attempt_at": "2026-12-10T23:37:16.870749+00:00",
+      "last_success_at": "2026-12-10T23:37:16.870749+00:00",
       "scope": "ASH 2026 淋巴系统肿瘤官方目录及媒体精选；相关场次累计覆盖 13/14；本次轮查 3 场；目录尚未轮查完",
       "status": "ok",
       "url": "https://onlineprogram.hematology.org/results-topic.aspx?topic=Lymphoid+Malignancies"
     },
     "eha": {
       "count": 90,
-      "last_attempt_at": "2026-12-09T05:36:28.554034+00:00",
-      "last_success_at": "2026-12-09T05:36:28.554034+00:00",
-      "scope": "EHA Library 公开摘要索引，起查第 25 页",
+      "last_attempt_at": "2026-12-10T23:37:16.870749+00:00",
+      "last_success_at": "2026-12-10T23:37:16.870749+00:00",
+      "scope": "EHA Library 公开摘要索引，起查第 31 页",
       "status": "ok",
       "url": "https://library.ehaweb.org/eha/content_mapping"
     },
     "pubmed": {
-      "count": 97,
-      "last_attempt_at": "2026-12-08T23:34:31.020897+00:00",
-      "last_success_at": "2026-12-08T23:34:31.020897+00:00",
+      "count": 99,
+      "last_attempt_at": "2026-12-10T23:37:16.870749+00:00",
+      "last_success_at": "2026-12-10T23:37:16.870749+00:00",
       "scope": "PubMed 新入库论文，按入库日期回看 3 天",
       "status": "ok",
       "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
